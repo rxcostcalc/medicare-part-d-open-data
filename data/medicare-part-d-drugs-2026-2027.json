@@ -1,0 +1,2098 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "Medicare Part D Out-of-Pocket Cap, M3P & CMS Negotiated MFP Drug Benchmark (2026–2027)",
+  "publisher": {
+    "name": "RxCostCalc",
+    "url": "https://rxcostcalc.com/",
+    "disclaimer": "Independent educational dataset; not affiliated with CMS, Medicare.gov, or HHS."
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "last_verified": "2026-12-02",
+  "official_sources": [
+    "https://www.medicare.gov/prescription-payment-plan/before-payment-option",
+    "https://www.cms.gov/inflation-reduction-act-and-medicare/selected-drugs-and-negotiated-prices"
+  ],
+  "statutory_year_rules": {
+    "2026": {
+      "year": 2026,
+      "oopCap": 2100,
+      "maxStandardDeductible": 615,
+      "defaultCoinsurancePct": 25,
+      "insulinMonthlyCap": 35,
+      "janMaxFirstMonthBill": 175,
+      "statusLabel": "Current Plan Year",
+      "cmsSourceUrl": "https://www.medicare.gov/prescription-payment-plan/before-payment-option"
+    },
+    "2027": {
+      "year": 2027,
+      "oopCap": 2400,
+      "maxStandardDeductible": 700,
+      "defaultCoinsurancePct": 25,
+      "insulinMonthlyCap": 35,
+      "janMaxFirstMonthBill": 200,
+      "statusLabel": "Effective Jan 1, 2027",
+      "cmsSourceUrl": "https://www.cms.gov/inflation-reduction-act-and-medicare/selected-drugs-and-negotiated-prices"
+    }
+  },
+  "coverage": {
+    "total_drugs": 102,
+    "cms_cycle1_2026_drugs": 10,
+    "cms_cycle2_2027_drugs": 17,
+    "clinical_categories": 8,
+    "part_d_carriers": 15
+  },
+  "drugs": [
+    {
+      "slug": "eliquis",
+      "brand_name": "Eliquis",
+      "generic_name": "apixaban",
+      "manufacturer": "Bristol Myers Squibb / Pfizer",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "Atrial Fibrillation (AFib)",
+        "Deep Vein Thrombosis (DVT)",
+        "Pulmonary Embolism"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 521,
+      "price_2026_30day_usd": 231,
+      "price_2027_30day_usd": 231,
+      "cms_discount_pct": 56,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/eliquis/"
+    },
+    {
+      "slug": "jardiance",
+      "brand_name": "Jardiance",
+      "generic_name": "empagliflozin",
+      "manufacturer": "Boehringer Ingelheim / Eli Lilly",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes",
+        "Heart Failure",
+        "Chronic Kidney Disease"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 573,
+      "price_2026_30day_usd": 197,
+      "price_2027_30day_usd": 197,
+      "cms_discount_pct": 66,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/jardiance/"
+    },
+    {
+      "slug": "xarelto",
+      "brand_name": "Xarelto",
+      "generic_name": "rivaroxaban",
+      "manufacturer": "Janssen Pharmaceuticals",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "Blood Clot Prevention",
+        "Atrial Fibrillation",
+        "Coronary & Peripheral Artery Disease"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 517,
+      "price_2026_30day_usd": 197,
+      "price_2027_30day_usd": 197,
+      "cms_discount_pct": 62,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/xarelto/"
+    },
+    {
+      "slug": "januvia",
+      "brand_name": "Januvia",
+      "generic_name": "sitagliptin",
+      "manufacturer": "Merck Sharp & Dohme",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 527,
+      "price_2026_30day_usd": 113,
+      "price_2027_30day_usd": 113,
+      "cms_discount_pct": 79,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/januvia/"
+    },
+    {
+      "slug": "farxiga",
+      "brand_name": "Farxiga",
+      "generic_name": "dapagliflozin",
+      "manufacturer": "AstraZeneca",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes",
+        "Heart Failure",
+        "Chronic Kidney Disease"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 556,
+      "price_2026_30day_usd": 178.5,
+      "price_2027_30day_usd": 178.5,
+      "cms_discount_pct": 68,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/farxiga/"
+    },
+    {
+      "slug": "entresto",
+      "brand_name": "Entresto",
+      "generic_name": "sacubitril / valsartan",
+      "manufacturer": "Novartis Pharmaceuticals",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "Chronic Heart Failure"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 628,
+      "price_2026_30day_usd": 295,
+      "price_2027_30day_usd": 295,
+      "cms_discount_pct": 53,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/entresto/"
+    },
+    {
+      "slug": "enbrel",
+      "brand_name": "Enbrel",
+      "generic_name": "etanercept",
+      "manufacturer": "Amgen / Immunex",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 7106,
+      "price_2026_30day_usd": 2355,
+      "price_2027_30day_usd": 2355,
+      "cms_discount_pct": 67,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/enbrel/"
+    },
+    {
+      "slug": "imbruvica",
+      "brand_name": "Imbruvica",
+      "generic_name": "ibrutinib",
+      "manufacturer": "Pharmacyclics / AbbVie",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "Mantle Cell Lymphoma",
+        "Waldenstrom Macroglobulinemia"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 14934,
+      "price_2026_30day_usd": 9319,
+      "price_2027_30day_usd": 9319,
+      "cms_discount_pct": 38,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/imbruvica/"
+    },
+    {
+      "slug": "stelara",
+      "brand_name": "Stelara",
+      "generic_name": "ustekinumab",
+      "manufacturer": "Janssen Biotech",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis",
+        "Crohn’s Disease",
+        "Ulcerative Colitis"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 13836,
+      "price_2026_30day_usd": 4695,
+      "price_2027_30day_usd": 4695,
+      "cms_discount_pct": 66,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/stelara/"
+    },
+    {
+      "slug": "fiasp-novolog",
+      "brand_name": "Fiasp / NovoLog",
+      "generic_name": "insulin aspart",
+      "manufacturer": "Novo Nordisk",
+      "category": "insulin",
+      "conditions": [
+        "Type 1 Diabetes",
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": 2026,
+      "list_price_30day_usd": 495,
+      "price_2026_30day_usd": 119,
+      "price_2027_30day_usd": 119,
+      "cms_discount_pct": 76,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": true,
+      "simulator_url": "https://rxcostcalc.com/drug/fiasp-novolog/"
+    },
+    {
+      "slug": "ozempic",
+      "brand_name": "Ozempic",
+      "generic_name": "semaglutide (injection)",
+      "manufacturer": "Novo Nordisk",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes",
+        "Cardiovascular Risk Reduction"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 968,
+      "price_2026_30day_usd": 968,
+      "price_2027_30day_usd": 274,
+      "cms_discount_pct": 60,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/ozempic/"
+    },
+    {
+      "slug": "rybelsus",
+      "brand_name": "Rybelsus",
+      "generic_name": "semaglutide (oral tablets)",
+      "manufacturer": "Novo Nordisk",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 968,
+      "price_2026_30day_usd": 968,
+      "price_2027_30day_usd": 274,
+      "cms_discount_pct": 60,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/rybelsus/"
+    },
+    {
+      "slug": "wegovy",
+      "brand_name": "Wegovy",
+      "generic_name": "semaglutide (2.4 mg injection)",
+      "manufacturer": "Novo Nordisk",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Cardiovascular Risk Reduction (FDA-approved Part D indication)",
+        "Chronic Weight Management"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 1349,
+      "price_2026_30day_usd": 1349,
+      "price_2027_30day_usd": 385.63,
+      "cms_discount_pct": 60,
+      "typical_tier": "Tier 4 Non-Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/wegovy/"
+    },
+    {
+      "slug": "trelegy-ellipta",
+      "brand_name": "Trelegy Ellipta",
+      "generic_name": "fluticasone / umeclidinium / vilanterol",
+      "manufacturer": "GlaxoSmithKline (GSK)",
+      "category": "asthma-copd",
+      "conditions": [
+        "COPD",
+        "Asthma"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 654,
+      "price_2026_30day_usd": 654,
+      "price_2027_30day_usd": 175,
+      "cms_discount_pct": 73,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/trelegy-ellipta/"
+    },
+    {
+      "slug": "xtandi",
+      "brand_name": "Xtandi",
+      "generic_name": "enzalutamide",
+      "manufacturer": "Astellas Pharma / Pfizer",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 13480,
+      "price_2026_30day_usd": 13480,
+      "price_2027_30day_usd": 7004,
+      "cms_discount_pct": 48,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/xtandi/"
+    },
+    {
+      "slug": "pomalyst",
+      "brand_name": "Pomalyst",
+      "generic_name": "pomalidomide",
+      "manufacturer": "Bristol Myers Squibb",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Multiple Myeloma",
+        "Kaposi Sarcoma"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 21744,
+      "price_2026_30day_usd": 21744,
+      "price_2027_30day_usd": 8650,
+      "cms_discount_pct": 60,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/pomalyst/"
+    },
+    {
+      "slug": "ibrance",
+      "brand_name": "Ibrance",
+      "generic_name": "palbociclib",
+      "manufacturer": "Pfizer",
+      "category": "cancer-oncology",
+      "conditions": [
+        "HR+/HER2- Advanced Breast Cancer"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 15741,
+      "price_2026_30day_usd": 15741,
+      "price_2027_30day_usd": 7871,
+      "cms_discount_pct": 50,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/ibrance/"
+    },
+    {
+      "slug": "ofev",
+      "brand_name": "Ofev",
+      "generic_name": "nintedanib",
+      "manufacturer": "Boehringer Ingelheim",
+      "category": "asthma-copd",
+      "conditions": [
+        "Idiopathic Pulmonary Fibrosis (IPF)",
+        "Chronic Fibrosing ILD"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 12622,
+      "price_2026_30day_usd": 12622,
+      "price_2027_30day_usd": 6350,
+      "cms_discount_pct": 50,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/ofev/"
+    },
+    {
+      "slug": "linzess",
+      "brand_name": "Linzess",
+      "generic_name": "linaclotide",
+      "manufacturer": "AbbVie / Ironwood",
+      "category": "digestive-gi",
+      "conditions": [
+        "Chronic Idiopathic Constipation",
+        "IBS with Constipation (IBS-C)"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 539,
+      "price_2026_30day_usd": 539,
+      "price_2027_30day_usd": 136,
+      "cms_discount_pct": 75,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/linzess/"
+    },
+    {
+      "slug": "calquence",
+      "brand_name": "Calquence",
+      "generic_name": "acalabrutinib",
+      "manufacturer": "AstraZeneca",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "Mantle Cell Lymphoma"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 14228,
+      "price_2026_30day_usd": 14228,
+      "price_2027_30day_usd": 8600,
+      "cms_discount_pct": 40,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/calquence/"
+    },
+    {
+      "slug": "austedo",
+      "brand_name": "Austedo / Austedo XR",
+      "generic_name": "deutetrabenazine",
+      "manufacturer": "Teva Pharmaceuticals",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Tardive Dyskinesia",
+        "Huntington’s Disease Chorea"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 6623,
+      "price_2026_30day_usd": 6623,
+      "price_2027_30day_usd": 4093,
+      "cms_discount_pct": 38,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/austedo/"
+    },
+    {
+      "slug": "breo-ellipta",
+      "brand_name": "Breo Ellipta",
+      "generic_name": "fluticasone furoate / vilanterol",
+      "manufacturer": "GlaxoSmithKline (GSK)",
+      "category": "asthma-copd",
+      "conditions": [
+        "COPD",
+        "Asthma"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 397,
+      "price_2026_30day_usd": 397,
+      "price_2027_30day_usd": 67,
+      "cms_discount_pct": 83,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/breo-ellipta/"
+    },
+    {
+      "slug": "xifaxan",
+      "brand_name": "Xifaxan",
+      "generic_name": "rifaximin",
+      "manufacturer": "Salix Pharmaceuticals / Bausch Health",
+      "category": "digestive-gi",
+      "conditions": [
+        "Hepatic Encephalopathy",
+        "IBS with Diarrhea (IBS-D)"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 2696,
+      "price_2026_30day_usd": 2696,
+      "price_2027_30day_usd": 1000,
+      "cms_discount_pct": 63,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/xifaxan/"
+    },
+    {
+      "slug": "vraylar",
+      "brand_name": "Vraylar",
+      "generic_name": "cariprazine",
+      "manufacturer": "AbbVie",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Bipolar I Disorder",
+        "Major Depressive Disorder",
+        "Schizophrenia"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 1376,
+      "price_2026_30day_usd": 1376,
+      "price_2027_30day_usd": 770,
+      "cms_discount_pct": 44,
+      "typical_tier": "Tier 4 Non-Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/vraylar/"
+    },
+    {
+      "slug": "tradjenta",
+      "brand_name": "Tradjenta",
+      "generic_name": "linagliptin",
+      "manufacturer": "Boehringer Ingelheim / Eli Lilly",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 488,
+      "price_2026_30day_usd": 488,
+      "price_2027_30day_usd": 78,
+      "cms_discount_pct": 84,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/tradjenta/"
+    },
+    {
+      "slug": "janumet",
+      "brand_name": "Janumet / Janumet XR",
+      "generic_name": "sitagliptin / metformin",
+      "manufacturer": "Merck Sharp & Dohme",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 526,
+      "price_2026_30day_usd": 526,
+      "price_2027_30day_usd": 80,
+      "cms_discount_pct": 85,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/janumet/"
+    },
+    {
+      "slug": "otezla",
+      "brand_name": "Otezla / Otezla XR",
+      "generic_name": "apremilast",
+      "manufacturer": "Amgen",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis",
+        "Behcet’s Disease Oral Ulcers"
+      ],
+      "cms_negotiation_cycle": 2027,
+      "list_price_30day_usd": 4722,
+      "price_2026_30day_usd": 4722,
+      "price_2027_30day_usd": 1650,
+      "cms_discount_pct": 65,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/otezla/"
+    },
+    {
+      "slug": "humira",
+      "brand_name": "Humira",
+      "generic_name": "adalimumab",
+      "manufacturer": "AbbVie",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Psoriasis",
+        "Crohn’s Disease",
+        "Ulcerative Colitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 6922,
+      "price_2026_30day_usd": 6922,
+      "price_2027_30day_usd": 6922,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/humira/"
+    },
+    {
+      "slug": "skyrizi",
+      "brand_name": "Skyrizi",
+      "generic_name": "risankizumab",
+      "manufacturer": "AbbVie",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis",
+        "Crohn’s Disease"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 7000,
+      "price_2026_30day_usd": 7000,
+      "price_2027_30day_usd": 7000,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/skyrizi/"
+    },
+    {
+      "slug": "dupixent",
+      "brand_name": "Dupixent",
+      "generic_name": "dupilumab",
+      "manufacturer": "Sanofi / Regeneron",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Atopic Dermatitis (Eczema)",
+        "Asthma",
+        "COPD",
+        "Chronic Rhinosinusitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 3800,
+      "price_2026_30day_usd": 3800,
+      "price_2027_30day_usd": 3800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/dupixent/"
+    },
+    {
+      "slug": "rinvoq",
+      "brand_name": "Rinvoq",
+      "generic_name": "upadacitinib",
+      "manufacturer": "AbbVie",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Psoriatic Arthritis",
+        "Atopic Dermatitis",
+        "Ulcerative Colitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 6400,
+      "price_2026_30day_usd": 6400,
+      "price_2027_30day_usd": 6400,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/rinvoq/"
+    },
+    {
+      "slug": "cosentyx",
+      "brand_name": "Cosentyx",
+      "generic_name": "secukinumab",
+      "manufacturer": "Novartis",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis",
+        "Ankylosing Spondylitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 7200,
+      "price_2026_30day_usd": 7200,
+      "price_2027_30day_usd": 7200,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/cosentyx/"
+    },
+    {
+      "slug": "mounjaro",
+      "brand_name": "Mounjaro",
+      "generic_name": "tirzepatide",
+      "manufacturer": "Eli Lilly",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1069,
+      "price_2026_30day_usd": 1069,
+      "price_2027_30day_usd": 1069,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/mounjaro/"
+    },
+    {
+      "slug": "trulicity",
+      "brand_name": "Trulicity",
+      "generic_name": "dulaglutide",
+      "manufacturer": "Eli Lilly",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes",
+        "Cardiovascular Risk Reduction"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 977,
+      "price_2026_30day_usd": 977,
+      "price_2027_30day_usd": 977,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/trulicity/"
+    },
+    {
+      "slug": "repatha",
+      "brand_name": "Repatha",
+      "generic_name": "evolocumab",
+      "manufacturer": "Amgen",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "High Cholesterol (Hyperlipidemia)",
+        "Cardiovascular Risk Reduction"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 540,
+      "price_2026_30day_usd": 540,
+      "price_2027_30day_usd": 540,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/repatha/"
+    },
+    {
+      "slug": "vyndaqel",
+      "brand_name": "Vyndaqel / Vyndamax",
+      "generic_name": "tafamidis",
+      "manufacturer": "Pfizer",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "ATTR-CM (Transthyretin Amyloid Cardiomyopathy)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 22000,
+      "price_2026_30day_usd": 22000,
+      "price_2027_30day_usd": 22000,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/vyndaqel/"
+    },
+    {
+      "slug": "revlimid",
+      "brand_name": "Revlimid",
+      "generic_name": "lenalidomide",
+      "manufacturer": "Bristol Myers Squibb",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Multiple Myeloma",
+        "Myelodysplastic Syndromes (MDS)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 18500,
+      "price_2026_30day_usd": 18500,
+      "price_2027_30day_usd": 18500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/revlimid/"
+    },
+    {
+      "slug": "jakafi",
+      "brand_name": "Jakafi",
+      "generic_name": "ruxolitinib",
+      "manufacturer": "Incyte",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Myelofibrosis",
+        "Polycythemia Vera",
+        "Graft-versus-Host Disease"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 17500,
+      "price_2026_30day_usd": 17500,
+      "price_2027_30day_usd": 17500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/jakafi/"
+    },
+    {
+      "slug": "tagrisso",
+      "brand_name": "Tagrisso",
+      "generic_name": "osimertinib",
+      "manufacturer": "AstraZeneca",
+      "category": "cancer-oncology",
+      "conditions": [
+        "EGFR-Mutated Non-Small Cell Lung Cancer (NSCLC)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 17000,
+      "price_2026_30day_usd": 17000,
+      "price_2027_30day_usd": 17000,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/tagrisso/"
+    },
+    {
+      "slug": "verzenio",
+      "brand_name": "Verzenio",
+      "generic_name": "abemaciclib",
+      "manufacturer": "Eli Lilly",
+      "category": "cancer-oncology",
+      "conditions": [
+        "HR+/HER2- Breast Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 15500,
+      "price_2026_30day_usd": 15500,
+      "price_2027_30day_usd": 15500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/verzenio/"
+    },
+    {
+      "slug": "kisqali",
+      "brand_name": "Kisqali",
+      "generic_name": "ribociclib",
+      "manufacturer": "Novartis",
+      "category": "cancer-oncology",
+      "conditions": [
+        "HR+/HER2- Breast Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 15800,
+      "price_2026_30day_usd": 15800,
+      "price_2027_30day_usd": 15800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/kisqali/"
+    },
+    {
+      "slug": "erleada",
+      "brand_name": "Erleada",
+      "generic_name": "apalutamide",
+      "manufacturer": "Janssen",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 14500,
+      "price_2026_30day_usd": 14500,
+      "price_2027_30day_usd": 14500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/erleada/"
+    },
+    {
+      "slug": "ingrezza",
+      "brand_name": "Ingrezza",
+      "generic_name": "valbenazine",
+      "manufacturer": "Neurocrine Biosciences",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Tardive Dyskinesia",
+        "Huntington’s Disease Chorea"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 8100,
+      "price_2026_30day_usd": 8100,
+      "price_2027_30day_usd": 8100,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/ingrezza/"
+    },
+    {
+      "slug": "nurtec-odt",
+      "brand_name": "Nurtec ODT",
+      "generic_name": "rimegepant",
+      "manufacturer": "Pfizer",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Acute Migraine Treatment",
+        "Episodic Migraine Prevention"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1050,
+      "price_2026_30day_usd": 1050,
+      "price_2027_30day_usd": 1050,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/nurtec-odt/"
+    },
+    {
+      "slug": "ubrelvy",
+      "brand_name": "Ubrelvy",
+      "generic_name": "ubrogepant",
+      "manufacturer": "AbbVie",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Acute Migraine Treatment"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1060,
+      "price_2026_30day_usd": 1060,
+      "price_2027_30day_usd": 1060,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/ubrelvy/"
+    },
+    {
+      "slug": "lantus",
+      "brand_name": "Lantus",
+      "generic_name": "insulin glargine",
+      "manufacturer": "Sanofi",
+      "category": "insulin",
+      "conditions": [
+        "Type 1 Diabetes",
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 300,
+      "price_2026_30day_usd": 300,
+      "price_2027_30day_usd": 300,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": true,
+      "simulator_url": "https://rxcostcalc.com/drug/lantus/"
+    },
+    {
+      "slug": "humalog",
+      "brand_name": "Humalog",
+      "generic_name": "insulin lispro",
+      "manufacturer": "Eli Lilly",
+      "category": "insulin",
+      "conditions": [
+        "Type 1 Diabetes",
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 300,
+      "price_2026_30day_usd": 300,
+      "price_2027_30day_usd": 300,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": true,
+      "simulator_url": "https://rxcostcalc.com/drug/humalog/"
+    },
+    {
+      "slug": "tresiba",
+      "brand_name": "Tresiba",
+      "generic_name": "insulin degludec",
+      "manufacturer": "Novo Nordisk",
+      "category": "insulin",
+      "conditions": [
+        "Type 1 Diabetes",
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 450,
+      "price_2026_30day_usd": 450,
+      "price_2027_30day_usd": 450,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": true,
+      "simulator_url": "https://rxcostcalc.com/drug/tresiba/"
+    },
+    {
+      "slug": "spiriva-respimat",
+      "brand_name": "Spiriva Respimat",
+      "generic_name": "tiotropium bromide",
+      "manufacturer": "Boehringer Ingelheim",
+      "category": "asthma-copd",
+      "conditions": [
+        "COPD",
+        "Asthma"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 520,
+      "price_2026_30day_usd": 520,
+      "price_2027_30day_usd": 520,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/spiriva-respimat/"
+    },
+    {
+      "slug": "symbicort",
+      "brand_name": "Symbicort",
+      "generic_name": "budesonide / formoterol",
+      "manufacturer": "AstraZeneca",
+      "category": "asthma-copd",
+      "conditions": [
+        "Asthma",
+        "COPD"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 380,
+      "price_2026_30day_usd": 380,
+      "price_2027_30day_usd": 380,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/symbicort/"
+    },
+    {
+      "slug": "myrbetriq",
+      "brand_name": "Myrbetriq",
+      "generic_name": "mirabegron",
+      "manufacturer": "Astellas Pharma",
+      "category": "digestive-gi",
+      "conditions": [
+        "Overactive Bladder (OAB)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 470,
+      "price_2026_30day_usd": 470,
+      "price_2027_30day_usd": 470,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/myrbetriq/"
+    },
+    {
+      "slug": "brukinsa",
+      "brand_name": "Brukinsa",
+      "generic_name": "zanubrutinib",
+      "manufacturer": "BeiGene",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "Mantle Cell Lymphoma",
+        "Waldenstrom Macroglobulinemia"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 15100,
+      "price_2026_30day_usd": 15100,
+      "price_2027_30day_usd": 15100,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/brukinsa/"
+    },
+    {
+      "slug": "xeljanz",
+      "brand_name": "Xeljanz / Xeljanz XR",
+      "generic_name": "tofacitinib",
+      "manufacturer": "Pfizer",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Psoriatic Arthritis",
+        "Ulcerative Colitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 5800,
+      "price_2026_30day_usd": 5800,
+      "price_2027_30day_usd": 5800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/xeljanz/"
+    },
+    {
+      "slug": "orencia",
+      "brand_name": "Orencia",
+      "generic_name": "abatacept",
+      "manufacturer": "Bristol Myers Squibb",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Psoriatic Arthritis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 5400,
+      "price_2026_30day_usd": 5400,
+      "price_2027_30day_usd": 5400,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/orencia/"
+    },
+    {
+      "slug": "actemra",
+      "brand_name": "Actemra",
+      "generic_name": "tocilizumab",
+      "manufacturer": "Genentech",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Giant Cell Arteritis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 4900,
+      "price_2026_30day_usd": 4900,
+      "price_2027_30day_usd": 4900,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/actemra/"
+    },
+    {
+      "slug": "taltz",
+      "brand_name": "Taltz",
+      "generic_name": "ixekizumab",
+      "manufacturer": "Eli Lilly",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis",
+        "Ankylosing Spondylitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 6900,
+      "price_2026_30day_usd": 6900,
+      "price_2027_30day_usd": 6900,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/taltz/"
+    },
+    {
+      "slug": "tremfya",
+      "brand_name": "Tremfya",
+      "generic_name": "guselkumab",
+      "manufacturer": "Janssen Biotech",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis",
+        "Ulcerative Colitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 6800,
+      "price_2026_30day_usd": 6800,
+      "price_2027_30day_usd": 6800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/tremfya/"
+    },
+    {
+      "slug": "sotyktu",
+      "brand_name": "Sotyktu",
+      "generic_name": "deucravacitinib",
+      "manufacturer": "Bristol Myers Squibb",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Moderate-to-Severe Plaque Psoriasis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 6200,
+      "price_2026_30day_usd": 6200,
+      "price_2027_30day_usd": 6200,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/sotyktu/"
+    },
+    {
+      "slug": "xolair",
+      "brand_name": "Xolair",
+      "generic_name": "omalizumab",
+      "manufacturer": "Genentech / Novartis",
+      "category": "asthma-copd",
+      "conditions": [
+        "Allergic Asthma",
+        "Chronic Spontaneous Urticaria",
+        "Food Allergies"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 3600,
+      "price_2026_30day_usd": 3600,
+      "price_2027_30day_usd": 3600,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/xolair/"
+    },
+    {
+      "slug": "fasenra",
+      "brand_name": "Fasenra",
+      "generic_name": "benralizumab",
+      "manufacturer": "AstraZeneca",
+      "category": "asthma-copd",
+      "conditions": [
+        "Severe Eosinophilic Asthma"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 5400,
+      "price_2026_30day_usd": 5400,
+      "price_2027_30day_usd": 5400,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/fasenra/"
+    },
+    {
+      "slug": "nucala",
+      "brand_name": "Nucala",
+      "generic_name": "mepolizumab",
+      "manufacturer": "GlaxoSmithKline (GSK)",
+      "category": "asthma-copd",
+      "conditions": [
+        "Severe Eosinophilic Asthma",
+        "Chronic Rhinosinusitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 3700,
+      "price_2026_30day_usd": 3700,
+      "price_2027_30day_usd": 3700,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/nucala/"
+    },
+    {
+      "slug": "anoro-ellipta",
+      "brand_name": "Anoro Ellipta",
+      "generic_name": "umeclidinium / vilanterol",
+      "manufacturer": "GlaxoSmithKline (GSK)",
+      "category": "asthma-copd",
+      "conditions": [
+        "COPD"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 520,
+      "price_2026_30day_usd": 520,
+      "price_2027_30day_usd": 520,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/anoro-ellipta/"
+    },
+    {
+      "slug": "stiolto-respimat",
+      "brand_name": "Stiolto Respimat",
+      "generic_name": "tiotropium / olodaterol",
+      "manufacturer": "Boehringer Ingelheim",
+      "category": "asthma-copd",
+      "conditions": [
+        "COPD"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 490,
+      "price_2026_30day_usd": 490,
+      "price_2027_30day_usd": 490,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/stiolto-respimat/"
+    },
+    {
+      "slug": "cabometyx",
+      "brand_name": "Cabometyx",
+      "generic_name": "cabozantinib",
+      "manufacturer": "Exelixis",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Renal Cell Carcinoma",
+        "Hepatocellular Carcinoma",
+        "Thyroid Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 24000,
+      "price_2026_30day_usd": 24000,
+      "price_2027_30day_usd": 24000,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/cabometyx/"
+    },
+    {
+      "slug": "lenvima",
+      "brand_name": "Lenvima",
+      "generic_name": "lenvatinib",
+      "manufacturer": "Eisai",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Thyroid Cancer",
+        "Renal Cell Carcinoma",
+        "Hepatocellular Carcinoma"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 22500,
+      "price_2026_30day_usd": 22500,
+      "price_2027_30day_usd": 22500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/lenvima/"
+    },
+    {
+      "slug": "lynparza",
+      "brand_name": "Lynparza",
+      "generic_name": "olaparib",
+      "manufacturer": "AstraZeneca / Merck",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Ovarian Cancer",
+        "Breast Cancer",
+        "Prostate Cancer",
+        "Pancreatic Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 16200,
+      "price_2026_30day_usd": 16200,
+      "price_2027_30day_usd": 16200,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/lynparza/"
+    },
+    {
+      "slug": "venclexta",
+      "brand_name": "Venclexta",
+      "generic_name": "venetoclax",
+      "manufacturer": "AbbVie / Genentech",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia (CLL)",
+        "Acute Myeloid Leukemia (AML)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 15400,
+      "price_2026_30day_usd": 15400,
+      "price_2027_30day_usd": 15400,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/venclexta/"
+    },
+    {
+      "slug": "alecensa",
+      "brand_name": "Alecensa",
+      "generic_name": "alectinib",
+      "manufacturer": "Genentech",
+      "category": "cancer-oncology",
+      "conditions": [
+        "ALK-Positive Non-Small Cell Lung Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 17800,
+      "price_2026_30day_usd": 17800,
+      "price_2027_30day_usd": 17800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/alecensa/"
+    },
+    {
+      "slug": "nubeqa",
+      "brand_name": "Nubeqa",
+      "generic_name": "darolutamide",
+      "manufacturer": "Bayer",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 13200,
+      "price_2026_30day_usd": 13200,
+      "price_2027_30day_usd": 13200,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/nubeqa/"
+    },
+    {
+      "slug": "orgovyx",
+      "brand_name": "Orgovyx",
+      "generic_name": "relugolix",
+      "manufacturer": "Sumitomo Pharma / Pfizer",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Advanced Prostate Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 2700,
+      "price_2026_30day_usd": 2700,
+      "price_2027_30day_usd": 2700,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/orgovyx/"
+    },
+    {
+      "slug": "inlyta",
+      "brand_name": "Inlyta",
+      "generic_name": "axitinib",
+      "manufacturer": "Pfizer",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Advanced Renal Cell Carcinoma"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 19200,
+      "price_2026_30day_usd": 19200,
+      "price_2027_30day_usd": 19200,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/inlyta/"
+    },
+    {
+      "slug": "sprycel",
+      "brand_name": "Sprycel",
+      "generic_name": "dasatinib",
+      "manufacturer": "Bristol Myers Squibb",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Chronic Myeloid Leukemia (CML)",
+        "Acute Lymphoblastic Leukemia (ALL)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 16500,
+      "price_2026_30day_usd": 16500,
+      "price_2027_30day_usd": 16500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/sprycel/"
+    },
+    {
+      "slug": "bosulif",
+      "brand_name": "Bosulif",
+      "generic_name": "bosutinib",
+      "manufacturer": "Pfizer",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Chronic Myeloid Leukemia (CML)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 18900,
+      "price_2026_30day_usd": 18900,
+      "price_2027_30day_usd": 18900,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/bosulif/"
+    },
+    {
+      "slug": "tafinlar",
+      "brand_name": "Tafinlar",
+      "generic_name": "dabrafenib",
+      "manufacturer": "Novartis",
+      "category": "cancer-oncology",
+      "conditions": [
+        "BRAF-Mutated Melanoma",
+        "NSCLC",
+        "Thyroid Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 13800,
+      "price_2026_30day_usd": 13800,
+      "price_2027_30day_usd": 13800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/tafinlar/"
+    },
+    {
+      "slug": "lonsurf",
+      "brand_name": "Lonsurf",
+      "generic_name": "trifluridine / tipiracil",
+      "manufacturer": "Taiho Oncology",
+      "category": "cancer-oncology",
+      "conditions": [
+        "Metastatic Colorectal Cancer",
+        "Gastric Cancer"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 14800,
+      "price_2026_30day_usd": 14800,
+      "price_2027_30day_usd": 14800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/lonsurf/"
+    },
+    {
+      "slug": "biktarvy",
+      "brand_name": "Biktarvy",
+      "generic_name": "bictegravir / emtricitabine / tenofovir alafenamide",
+      "manufacturer": "Gilead Sciences",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "HIV-1 Treatment"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 3980,
+      "price_2026_30day_usd": 3980,
+      "price_2027_30day_usd": 3980,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/biktarvy/"
+    },
+    {
+      "slug": "descovy",
+      "brand_name": "Descovy",
+      "generic_name": "emtricitabine / tenofovir alafenamide",
+      "manufacturer": "Gilead Sciences",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "HIV-1 Treatment",
+        "HIV PrEP"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 2200,
+      "price_2026_30day_usd": 2200,
+      "price_2027_30day_usd": 2200,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/descovy/"
+    },
+    {
+      "slug": "zepbound",
+      "brand_name": "Zepbound",
+      "generic_name": "tirzepatide",
+      "manufacturer": "Eli Lilly",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Obstructive Sleep Apnea (Approved Part D Indication)",
+        "Chronic Weight Management"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1060,
+      "price_2026_30day_usd": 1060,
+      "price_2027_30day_usd": 1060,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 4 Non-Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/zepbound/"
+    },
+    {
+      "slug": "victoza",
+      "brand_name": "Victoza",
+      "generic_name": "liraglutide",
+      "manufacturer": "Novo Nordisk",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes",
+        "Cardiovascular Risk Reduction"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 815,
+      "price_2026_30day_usd": 815,
+      "price_2027_30day_usd": 815,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/victoza/"
+    },
+    {
+      "slug": "bydureon-bcise",
+      "brand_name": "Bydureon BCise",
+      "generic_name": "exenatide extended-release",
+      "manufacturer": "AstraZeneca",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 830,
+      "price_2026_30day_usd": 830,
+      "price_2027_30day_usd": 830,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/bydureon-bcise/"
+    },
+    {
+      "slug": "kerendia",
+      "brand_name": "Kerendia",
+      "generic_name": "finerenone",
+      "manufacturer": "Bayer",
+      "category": "diabetes-glp1",
+      "conditions": [
+        "Chronic Kidney Disease Associated with Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 680,
+      "price_2026_30day_usd": 680,
+      "price_2027_30day_usd": 680,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/kerendia/"
+    },
+    {
+      "slug": "toujeo",
+      "brand_name": "Toujeo",
+      "generic_name": "insulin glargine U-300",
+      "manufacturer": "Sanofi",
+      "category": "insulin",
+      "conditions": [
+        "Type 1 Diabetes",
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 410,
+      "price_2026_30day_usd": 410,
+      "price_2027_30day_usd": 410,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": true,
+      "simulator_url": "https://rxcostcalc.com/drug/toujeo/"
+    },
+    {
+      "slug": "basaglar",
+      "brand_name": "Basaglar",
+      "generic_name": "insulin glargine",
+      "manufacturer": "Eli Lilly",
+      "category": "insulin",
+      "conditions": [
+        "Type 1 Diabetes",
+        "Type 2 Diabetes"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 325,
+      "price_2026_30day_usd": 325,
+      "price_2027_30day_usd": 325,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": true,
+      "simulator_url": "https://rxcostcalc.com/drug/basaglar/"
+    },
+    {
+      "slug": "brilinta",
+      "brand_name": "Brilinta",
+      "generic_name": "ticagrelor",
+      "manufacturer": "AstraZeneca",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "Acute Coronary Syndrome",
+        "Heart Attack / Stroke Prevention"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 460,
+      "price_2026_30day_usd": 460,
+      "price_2027_30day_usd": 460,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/brilinta/"
+    },
+    {
+      "slug": "corlanor",
+      "brand_name": "Corlanor",
+      "generic_name": "ivabradine",
+      "manufacturer": "Amgen",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "Chronic Heart Failure"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 560,
+      "price_2026_30day_usd": 560,
+      "price_2027_30day_usd": 560,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/corlanor/"
+    },
+    {
+      "slug": "multaq",
+      "brand_name": "Multaq",
+      "generic_name": "dronedarone",
+      "manufacturer": "Sanofi",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "Atrial Fibrillation (AFib)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 780,
+      "price_2026_30day_usd": 780,
+      "price_2027_30day_usd": 780,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/multaq/"
+    },
+    {
+      "slug": "praluent",
+      "brand_name": "Praluent",
+      "generic_name": "alirocumab",
+      "manufacturer": "Sanofi / Regeneron",
+      "category": "blood-thinners-heart",
+      "conditions": [
+        "High Cholesterol",
+        "Cardiovascular Risk Reduction"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 540,
+      "price_2026_30day_usd": 540,
+      "price_2027_30day_usd": 540,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/praluent/"
+    },
+    {
+      "slug": "kesimpta",
+      "brand_name": "Kesimpta",
+      "generic_name": "ofatumumab",
+      "manufacturer": "Novartis",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Relapsing Multiple Sclerosis (MS)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 8500,
+      "price_2026_30day_usd": 8500,
+      "price_2027_30day_usd": 8500,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/kesimpta/"
+    },
+    {
+      "slug": "gilenya",
+      "brand_name": "Gilenya",
+      "generic_name": "fingolimod",
+      "manufacturer": "Novartis",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Relapsing Multiple Sclerosis (MS)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 9600,
+      "price_2026_30day_usd": 9600,
+      "price_2027_30day_usd": 9600,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/gilenya/"
+    },
+    {
+      "slug": "zeposia",
+      "brand_name": "Zeposia",
+      "generic_name": "ozanimod",
+      "manufacturer": "Bristol Myers Squibb",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Multiple Sclerosis",
+        "Ulcerative Colitis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 8400,
+      "price_2026_30day_usd": 8400,
+      "price_2027_30day_usd": 8400,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/zeposia/"
+    },
+    {
+      "slug": "aimovig",
+      "brand_name": "Aimovig",
+      "generic_name": "erenumab-aooe",
+      "manufacturer": "Amgen",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Migraine Prevention"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 760,
+      "price_2026_30day_usd": 760,
+      "price_2027_30day_usd": 760,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/aimovig/"
+    },
+    {
+      "slug": "emgality",
+      "brand_name": "Emgality",
+      "generic_name": "galcanezumab-gnlm",
+      "manufacturer": "Eli Lilly",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Migraine Prevention",
+        "Episodic Cluster Headache"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 730,
+      "price_2026_30day_usd": 730,
+      "price_2027_30day_usd": 730,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/emgality/"
+    },
+    {
+      "slug": "qulipta",
+      "brand_name": "Qulipta",
+      "generic_name": "atogepant",
+      "manufacturer": "AbbVie",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Episodic & Chronic Migraine Prevention"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1120,
+      "price_2026_30day_usd": 1120,
+      "price_2027_30day_usd": 1120,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/qulipta/"
+    },
+    {
+      "slug": "rexulti",
+      "brand_name": "Rexulti",
+      "generic_name": "brexpiprazole",
+      "manufacturer": "Otsuka / Lundbeck",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Major Depressive Disorder",
+        "Schizophrenia",
+        "Alzheimer’s Agitation"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1480,
+      "price_2026_30day_usd": 1480,
+      "price_2027_30day_usd": 1480,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 4 Non-Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/rexulti/"
+    },
+    {
+      "slug": "caplyta",
+      "brand_name": "Caplyta",
+      "generic_name": "lumateperone",
+      "manufacturer": "Intra-Cellular Therapies / J&J",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Bipolar Depression",
+        "Schizophrenia"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1680,
+      "price_2026_30day_usd": 1680,
+      "price_2027_30day_usd": 1680,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/caplyta/"
+    },
+    {
+      "slug": "latuda",
+      "brand_name": "Latuda (Lurasidone)",
+      "generic_name": "lurasidone",
+      "manufacturer": "Sumitomo Pharma / Generics",
+      "category": "neurology-psychiatry",
+      "conditions": [
+        "Bipolar Depression",
+        "Schizophrenia"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 1450,
+      "price_2026_30day_usd": 1450,
+      "price_2027_30day_usd": 1450,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 4 Non-Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/latuda/"
+    },
+    {
+      "slug": "xiidra",
+      "brand_name": "Xiidra",
+      "generic_name": "lifitegrast",
+      "manufacturer": "Bausch + Lomb",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Dry Eye Disease"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 670,
+      "price_2026_30day_usd": 670,
+      "price_2027_30day_usd": 670,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/xiidra/"
+    },
+    {
+      "slug": "restasis",
+      "brand_name": "Restasis",
+      "generic_name": "cyclosporine ophthalmic",
+      "manufacturer": "AbbVie",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Chronic Dry Eye"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 650,
+      "price_2026_30day_usd": 650,
+      "price_2027_30day_usd": 650,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/restasis/"
+    },
+    {
+      "slug": "gemtesa",
+      "brand_name": "Gemtesa",
+      "generic_name": "vibegron",
+      "manufacturer": "Sumitomo Pharma",
+      "category": "digestive-gi",
+      "conditions": [
+        "Overactive Bladder (OAB)"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 510,
+      "price_2026_30day_usd": 510,
+      "price_2027_30day_usd": 510,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/gemtesa/"
+    },
+    {
+      "slug": "trulance",
+      "brand_name": "Trulance",
+      "generic_name": "plecanatide",
+      "manufacturer": "Salix Pharmaceuticals",
+      "category": "digestive-gi",
+      "conditions": [
+        "Chronic Idiopathic Constipation",
+        "IBS-C"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 540,
+      "price_2026_30day_usd": 540,
+      "price_2027_30day_usd": 540,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 3 Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/trulance/"
+    },
+    {
+      "slug": "motegrity",
+      "brand_name": "Motegrity",
+      "generic_name": "prucalopride",
+      "manufacturer": "Takeda",
+      "category": "digestive-gi",
+      "conditions": [
+        "Chronic Idiopathic Constipation"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 520,
+      "price_2026_30day_usd": 520,
+      "price_2027_30day_usd": 520,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 4 Non-Preferred Brand",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/motegrity/"
+    },
+    {
+      "slug": "tymlos",
+      "brand_name": "Tymlos",
+      "generic_name": "abaloparatide",
+      "manufacturer": "Radius Health",
+      "category": "autoimmune-arthritis",
+      "conditions": [
+        "Severe Osteoporosis"
+      ],
+      "cms_negotiation_cycle": null,
+      "list_price_30day_usd": 2800,
+      "price_2026_30day_usd": 2800,
+      "price_2027_30day_usd": 2800,
+      "cms_discount_pct": null,
+      "typical_tier": "Tier 5 Specialty",
+      "is_insulin_35_cap": false,
+      "simulator_url": "https://rxcostcalc.com/drug/tymlos/"
+    }
+  ],
+  "carriers": [
+    {
+      "slug": "unitedhealthcare",
+      "name": "UnitedHealthcare (AARP MedicareRx)",
+      "pbm_partner": "OptumRx",
+      "plan_types": "Standalone Part D (PDP) & Medicare Advantage (MAPD)",
+      "official_portal_url": "https://www.uhc.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/unitedhealthcare/"
+    },
+    {
+      "slug": "humana",
+      "name": "Humana Medicare Part D",
+      "pbm_partner": "CenterWell Pharmacy / Humana Pharmacy Solutions",
+      "plan_types": "Humana Walmart Value Rx, Premier Rx & Medicare Advantage",
+      "official_portal_url": "https://www.humana.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/humana/"
+    },
+    {
+      "slug": "aetna-silverscript",
+      "name": "Aetna Medicare & SilverScript",
+      "pbm_partner": "CVS Caremark",
+      "plan_types": "SilverScript SmartSaver / Choice PDP & Aetna MAPD",
+      "official_portal_url": "https://www.aetnamedicare.com",
+      "guide_url": "https://rxcostcalc.com/plans/aetna-silverscript/"
+    },
+    {
+      "slug": "wellcare",
+      "name": "Wellcare Medicare Part D",
+      "pbm_partner": "Express Scripts",
+      "plan_types": "Wellcare Value Script, Classic PDP & Medicare Advantage",
+      "official_portal_url": "https://www.wellcare.com",
+      "guide_url": "https://rxcostcalc.com/plans/wellcare/"
+    },
+    {
+      "slug": "cigna",
+      "name": "Cigna Healthcare Medicare Part D",
+      "pbm_partner": "Express Scripts",
+      "plan_types": "Cigna Saver Rx, Assurance Rx & Medicare Advantage",
+      "official_portal_url": "https://www.cigna.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/cigna/"
+    },
+    {
+      "slug": "blue-cross-blue-shield",
+      "name": "Blue Cross Blue Shield (BCBS) Medicare",
+      "pbm_partner": "Prime Therapeutics / Caremark (varies by state)",
+      "plan_types": "State-level BCBS Part D (BlueRx) & Medicare Advantage Plans",
+      "official_portal_url": "https://www.bcbs.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/blue-cross-blue-shield/"
+    },
+    {
+      "slug": "kaiser-permanente",
+      "name": "Kaiser Permanente Medicare Advantage",
+      "pbm_partner": "Kaiser Permanente Pharmacy",
+      "plan_types": "Integrated Medicare Advantage with Part D (Senior Advantage)",
+      "official_portal_url": "https://healthy.kaiserpermanente.org/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/kaiser-permanente/"
+    },
+    {
+      "slug": "cvs-caremark",
+      "name": "CVS Caremark Medicare Part D",
+      "pbm_partner": "CVS Caremark",
+      "plan_types": "Pharmacy Benefit Manager (PBM) for Aetna, SilverScript & Employer EGWP Plans",
+      "official_portal_url": "https://www.caremark.com",
+      "guide_url": "https://rxcostcalc.com/plans/cvs-caremark/"
+    },
+    {
+      "slug": "express-scripts",
+      "name": "Express Scripts Medicare (PDP)",
+      "pbm_partner": "Express Scripts (Evernorth)",
+      "plan_types": "Express Scripts Medicare Saver / Value / Choice PDP & PBM",
+      "official_portal_url": "https://www.express-scripts.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/express-scripts/"
+    },
+    {
+      "slug": "optumrx",
+      "name": "OptumRx Medicare Part D",
+      "pbm_partner": "OptumRx",
+      "plan_types": "PBM for UnitedHealthcare & Independent Retiree Part D Plans",
+      "official_portal_url": "https://www.optumrx.com",
+      "guide_url": "https://rxcostcalc.com/plans/optumrx/"
+    },
+    {
+      "slug": "anthem",
+      "name": "Anthem (Elevance Health) Medicare",
+      "pbm_partner": "CarelonRx",
+      "plan_types": "Anthem MediBlue Medicare Advantage & Standalone Part D",
+      "official_portal_url": "https://www.anthem.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/anthem/"
+    },
+    {
+      "slug": "highmark",
+      "name": "Highmark Medicare Part D & Freedom Blue",
+      "pbm_partner": "Express Scripts / Highmark Pharmacy",
+      "plan_types": "Blue Rx PDP, Freedom Blue PPO & Security Blue HMO",
+      "official_portal_url": "https://www.highmark.com/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/highmark/"
+    },
+    {
+      "slug": "emblemhealth",
+      "name": "EmblemHealth Medicare Part D",
+      "pbm_partner": "Express Scripts",
+      "plan_types": "EmblemHealth VIP Medicare Advantage & Part D (New York)",
+      "official_portal_url": "https://www.emblemhealth.com/plans/medicare",
+      "guide_url": "https://rxcostcalc.com/plans/emblemhealth/"
+    },
+    {
+      "slug": "devoted-health",
+      "name": "Devoted Health Medicare Advantage",
+      "pbm_partner": "CVS Caremark",
+      "plan_types": "Medicare Advantage with Part D (MAPD)",
+      "official_portal_url": "https://www.devoted.com",
+      "guide_url": "https://rxcostcalc.com/plans/devoted-health/"
+    },
+    {
+      "slug": "scan-health-plan",
+      "name": "SCAN Health Plan Medicare Advantage",
+      "pbm_partner": "Express Scripts",
+      "plan_types": "Not-for-Profit Medicare Advantage with Part D (CA, AZ, NV, TX, NM)",
+      "official_portal_url": "https://www.scanhealthplan.com",
+      "guide_url": "https://rxcostcalc.com/plans/scan-health-plan/"
+    }
+  ]
+}

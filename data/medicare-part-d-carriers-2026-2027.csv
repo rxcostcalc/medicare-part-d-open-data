@@ -1,0 +1,16 @@
+slug,carrier_name,short_name,plan_types,pbm_partner,official_portal_url,guide_url
+unitedhealthcare,UnitedHealthcare (AARP MedicareRx),UnitedHealthcare,Standalone Part D (PDP) & Medicare Advantage (MAPD),OptumRx,https://www.uhc.com/medicare,https://rxcostcalc.com/plans/unitedhealthcare/
+humana,Humana Medicare Part D,Humana,"Humana Walmart Value Rx, Premier Rx & Medicare Advantage",CenterWell Pharmacy / Humana Pharmacy Solutions,https://www.humana.com/medicare,https://rxcostcalc.com/plans/humana/
+aetna-silverscript,Aetna Medicare & SilverScript,Aetna / SilverScript,SilverScript SmartSaver / Choice PDP & Aetna MAPD,CVS Caremark,https://www.aetnamedicare.com,https://rxcostcalc.com/plans/aetna-silverscript/
+wellcare,Wellcare Medicare Part D,Wellcare,"Wellcare Value Script, Classic PDP & Medicare Advantage",Express Scripts,https://www.wellcare.com,https://rxcostcalc.com/plans/wellcare/
+cigna,Cigna Healthcare Medicare Part D,Cigna Healthcare,"Cigna Saver Rx, Assurance Rx & Medicare Advantage",Express Scripts,https://www.cigna.com/medicare,https://rxcostcalc.com/plans/cigna/
+blue-cross-blue-shield,Blue Cross Blue Shield (BCBS) Medicare,Blue Cross Blue Shield,State-level BCBS Part D (BlueRx) & Medicare Advantage Plans,Prime Therapeutics / Caremark (varies by state),https://www.bcbs.com/medicare,https://rxcostcalc.com/plans/blue-cross-blue-shield/
+kaiser-permanente,Kaiser Permanente Medicare Advantage,Kaiser Permanente,Integrated Medicare Advantage with Part D (Senior Advantage),Kaiser Permanente Pharmacy,https://healthy.kaiserpermanente.org/medicare,https://rxcostcalc.com/plans/kaiser-permanente/
+cvs-caremark,CVS Caremark Medicare Part D,CVS Caremark,"Pharmacy Benefit Manager (PBM) for Aetna, SilverScript & Employer EGWP Plans",CVS Caremark,https://www.caremark.com,https://rxcostcalc.com/plans/cvs-caremark/
+express-scripts,Express Scripts Medicare (PDP),Express Scripts,Express Scripts Medicare Saver / Value / Choice PDP & PBM,Express Scripts (Evernorth),https://www.express-scripts.com/medicare,https://rxcostcalc.com/plans/express-scripts/
+optumrx,OptumRx Medicare Part D,OptumRx,PBM for UnitedHealthcare & Independent Retiree Part D Plans,OptumRx,https://www.optumrx.com,https://rxcostcalc.com/plans/optumrx/
+anthem,Anthem (Elevance Health) Medicare,Anthem,Anthem MediBlue Medicare Advantage & Standalone Part D,CarelonRx,https://www.anthem.com/medicare,https://rxcostcalc.com/plans/anthem/
+highmark,Highmark Medicare Part D & Freedom Blue,Highmark,"Blue Rx PDP, Freedom Blue PPO & Security Blue HMO",Express Scripts / Highmark Pharmacy,https://www.highmark.com/medicare,https://rxcostcalc.com/plans/highmark/
+emblemhealth,EmblemHealth Medicare Part D,EmblemHealth,EmblemHealth VIP Medicare Advantage & Part D (New York),Express Scripts,https://www.emblemhealth.com/plans/medicare,https://rxcostcalc.com/plans/emblemhealth/
+devoted-health,Devoted Health Medicare Advantage,Devoted Health,Medicare Advantage with Part D (MAPD),CVS Caremark,https://www.devoted.com,https://rxcostcalc.com/plans/devoted-health/
+scan-health-plan,SCAN Health Plan Medicare Advantage,SCAN Health Plan,"Not-for-Profit Medicare Advantage with Part D (CA, AZ, NV, TX, NM)",Express Scripts,https://www.scanhealthplan.com,https://rxcostcalc.com/plans/scan-health-plan/

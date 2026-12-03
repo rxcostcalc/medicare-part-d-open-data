@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Medicare Part D Prescription Drug Pricing & CMS MFP Benchmark Dataset (2026–2027)"
+version: "2026.1"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+url: "https://rxcostcalc.com/open-data/"
+authors:
+  - name: "RxCostCalc.com Open Data"
+keywords:
+  - medicare-part-d
+  - prescription-drug-pricing
+  - cms-mfp
+  - m3p
+  - healthcare-open-data
