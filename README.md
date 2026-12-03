@@ -1,7 +1,10 @@
 # Medicare Part D Prescription Drug Pricing & CMS MFP Benchmark Dataset (2026–2027)
 
+[![DOI](https://zenodo.org/badge/github/1481737257.svg)](https://doi.org/10.5281/zenodo.24772501)
+
 Open, machine-readable dataset covering **102 Medicare Part D prescription drugs** (including **CMS Inflation Reduction Act Cycle 1 (2026) and Cycle 2 (2027) Maximum Fair Prices**) and **15 major Part D carriers & PBM mappings**.
 
+- **DOI (Zenodo Archive)**: [10.5281/zenodo.24772501](https://doi.org/10.5281/zenodo.24772501)
 - **Interactive M3P Out-of-Pocket Simulator**: [https://rxcostcalc.com/](https://rxcostcalc.com/)
 - **Open Data & Methodology**: [https://rxcostcalc.com/open-data/](https://rxcostcalc.com/open-data/)
 - **2026–2027 CMS Negotiated Drugs**: [https://rxcostcalc.com/negotiated-drugs/](https://rxcostcalc.com/negotiated-drugs/)
